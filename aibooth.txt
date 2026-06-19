@@ -1,0 +1,69 @@
+text
+Create ONLY a "Magic AI Photobooth Strip" React component to ADD to my EXISTING DV Photobooth. NO full photobooth - just single AI button integration.
+
+🎯 INTEGRATES AS ONE BUTTON:
+Current DV Photobooth:
+[🍒 Filters] [📸 4-Shot Strip] [⬇️ Download]
+↓ ADD THIS
+[🍒 Filters] [✨ AI Magic] [📸 4-Shot Strip] [⬇️ Download]
+
+text
+
+FLOW (20s total):
+1. Click "✨ AI Magic Strip" 
+2. Shot 1: Live webcam capture (0s)
+3. "Generating AI you..." spinner (15s)
+4. Shots 2-4: Cyberpunk/Flapper/Superhero versions
+5. Pink cherry strip download (MATCHES my DV design)
+
+📦 MINIMAL DEPENDENCIES:
+```bash
+npm i face-api.js @mediapipe/hands html2canvas
+pip install flask requests pillow
+🔢 AI PROMPTS (using detected age/gender):
+
+text
+Shot 2: "${age}yo ${gender} cyberpunk hero, neon pink city"
+Shot 3: "${age}yo ${gender} 1920s flapper, vintage glam" 
+Shot 4: "${age}yo ${gender} superhero, metallic suit"
+�� PINK CHERRY STRIP (EXACTLY matches my TikTok):
+
+300x1200px, #F8E1E9 bg + cherry bows
+
+4x 260px rounded white frames
+
+"DV AI Photobooth ✨" header
+
+Same font/layout as my existing strips
+
+📁 FILES TO GENERATE:
+
+text
+src/components/MagicAIStrip.jsx      // Single drop-in component
+backend/ai_generator.py             // Flask API (50MB RAM)
+💻 INTEGRATION (2 lines):
+
+jsx
+// In my existing App.jsx
+import MagicAIStrip from './components/MagicAIStrip';
+<MagicAIStripButton showAI={setShowAI} />  // That's it!
+BACKEND - HF Cloud API only:
+
+python
+@app.route('/api/ai-strip')
+def generate_ai():
+    # Calls HF Stable Diffusion API (3s/image)
+    # Returns 3 AI images matching Shot 1 face
+OUTPUT:
+
+1 React component file (300 lines)
+
+1 Flask file (100 lines)
+
+Copy-paste integration instructions
+
+HF token setup (free 1000 images/month)
+
+20s button → viral AI strip. Perfect portfolio upgrade without touching my finished DV Photobooth! 🎀🤖
+
+

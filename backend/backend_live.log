@@ -1,0 +1,7 @@
+🚀 Starting AI Generator API...
+📝 Make sure to set your HF_TOKEN environment variable!
+🌐 Get your token from: https://huggingface.co/settings/tokens
+ * Serving Flask app 'ai_generator'
+ * Debug mode: on
+Address already in use
+Port 5000 is in use by another program. Either identify and stop that program, or start the server with a different port.

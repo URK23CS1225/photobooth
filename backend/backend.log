@@ -1,0 +1,25 @@
+🚀 Starting AI Generator API...
+📝 Make sure to set your HF_TOKEN environment variable!
+🌐 Get your token from: https://huggingface.co/settings/tokens
+ * Serving Flask app 'ai_generator'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[33mPress CTRL+C to quit[0m
+ * Restarting with watchdog (inotify)
+ * Debugger is active!
+ * Debugger PIN: 104-394-686
+127.0.0.1 - - [20/Feb/2026 22:30:54] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [20/Feb/2026 22:31:51] "OPTIONS /api/generate-ai HTTP/1.1" 200 -
+127.0.0.1 - - [20/Feb/2026 22:31:52] "[35m[1mPOST /api/generate-ai HTTP/1.1[0m" 500 -
+127.0.0.1 - - [20/Feb/2026 22:31:53] "[35m[1mPOST /api/generate-ai HTTP/1.1[0m" 500 -
+127.0.0.1 - - [20/Feb/2026 22:31:53] "[35m[1mPOST /api/generate-ai HTTP/1.1[0m" 500 -
+🚀 Starting AI Generator API...
+📝 Make sure to set your HF_TOKEN environment variable!
+🌐 Get your token from: https://huggingface.co/settings/tokens
+Generating image for prompt: Cyberpunk Hero
+API Error: 410 - {"error":"https://api-inference.huggingface.co is no longer supported. Please use https://router.huggingface.co instead."}
+Generating image for prompt: 20 year old female as 1920s flapper, vintage glamour, art deco, sepia tones, elegant portrait
+API Error: 410 - {"error":"https://api-inference.huggingface.co is no longer supported. Please use https://router.huggingface.co instead."}
+Generating image for prompt: 20 year old female as superhero, metallic suit, powerful pose, comic book style, dramatic lighting
+API Error: 410 - {"error":"https://api-inference.huggingface.co is no longer supported. Please use https://router.huggingface.co instead."}
